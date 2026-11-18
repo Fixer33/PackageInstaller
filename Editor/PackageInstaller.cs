@@ -19,19 +19,22 @@ namespace PackageInstaller.Editor
         {
             string filePath = "Packages/com.fixer33.package-installer/packages-list.json";
 #if PACKAGES_DEV
-            filePath = "Assets/" + filePath;            
+            filePath = "Assets/" + filePath;
 #endif
             var file = AssetDatabase.LoadAssetAtPath<TextAsset>(filePath);
-            
+
             _recordArray = JsonUtility.FromJson<PackageRecordArray>(file.text);
         }
 
         #region Package listing
 
         private static ListRequest _listRequest;
-        private static Action<List<string>> _listRequestCallback;
+        private static Action<Dictionary<string, string>> _listRequestCallback;
 
-        internal static bool RefreshInstalledPackages(Action<List<string>> callback)
+        /// <summary>
+        /// Requests installed packages. Callback receives package name -> installed version
+        /// </summary>
+        internal static bool RefreshInstalledPackages(Action<Dictionary<string, string>> callback)
         {
             if (_listRequest is { IsCompleted: false })
                 return false;
@@ -47,42 +50,43 @@ namespace PackageInstaller.Editor
         {
             if (_listRequest.IsCompleted == false)
                 return;
-            
+
             EditorApplication.update -= ListRequestProgress;
-            _listRequestCallback?.Invoke(_listRequest.Result.Select(i => i.packageId).ToList());
+            var result = new Dictionary<string, string>();
+            if (_listRequest.Status == StatusCode.Success && _listRequest.Result != null)
+            {
+                foreach (var info in _listRequest.Result)
+                    result[info.name] = info.version;
+            }
+
+            var callback = _listRequestCallback;
             _listRequestCallback = null;
             _listRequest = null;
+            callback?.Invoke(result);
         }
 
         #endregion
 
-        #region Package adding
+        #region Package changes
 
-        private static AddAndRemoveRequest _activeAddRequest;
-        private static Action _addRequestCallback;
-
-        internal static void InstallPackages(PackageRecord[] packages, Action callback)
+        /// <summary>
+        /// Adds and removes packages in a single Package Manager operation, so Unity resolves and reloads once
+        /// </summary>
+        internal static AddAndRemoveRequest Apply(string[] urlsToAdd, string[] idsToRemove)
         {
-            if (_activeAddRequest is { IsCompleted: false } )
-                return;
-
-            List<string> packagesToAdd = GetPackagesWithDependencies(packages);
-            _addRequestCallback = callback;
-            _activeAddRequest = Client.AddAndRemove(packagesToAdd
-                .Select(i => GetPackageById(i).GetValueOrDefault(new PackageRecord(){PackageUrl = i}).PackageUrl).ToArray(), Array.Empty<string>());
-            EditorApplication.update -= InstallPackageProgress;
-            EditorApplication.update += InstallPackageProgress;
+            return Client.AddAndRemove(urlsToAdd is { Length: > 0 } ? urlsToAdd : null,
+                idsToRemove is { Length: > 0 } ? idsToRemove : null);
         }
 
-        private static void InstallPackageProgress()
+        /// <summary>
+        /// Resolves package ids to the values that can be passed to the Package Manager (git urls for known packages)
+        /// </summary>
+        internal static string GetInstallTarget(string packageId)
         {
-            if (_activeAddRequest is { IsCompleted: false })
-                return;
-            
-            EditorApplication.update -= InstallPackageProgress;
-            _addRequestCallback?.Invoke();
-            _addRequestCallback = null;
-            _activeAddRequest = null;
+            var record = GetPackageById(packageId);
+            return record.HasValue && string.IsNullOrEmpty(record.Value.PackageUrl) == false
+                ? record.Value.PackageUrl
+                : packageId;
         }
 
         #endregion
@@ -108,7 +112,7 @@ namespace PackageInstaller.Editor
 
                     if (packageRecord.Dependencies is not { Length: > 0})
                         continue;
-                        
+
                     foreach (var packageDependency in packageRecord.Dependencies)
                     {
                         var packageById = GetPackageById(packageDependency);
@@ -120,7 +124,7 @@ namespace PackageInstaller.Editor
                                 packageList.Add(packageById.Value);
                             }
                         }
-                        else
+                        else if (result.Contains(packageDependency) == false)
                         {
                             result.Add(packageDependency);
                         }
@@ -145,7 +149,10 @@ namespace PackageInstaller.Editor
 
             return null;
         }
-        
+
         internal static PackageGroupRecord[] GetPackageGroupRecords() => _recordArray.Groups;
+
+        internal static List<PackageRecord> GetAllRecords() =>
+            _recordArray.Groups.SelectMany(g => g.Records).ToList();
     }
 }

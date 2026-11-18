@@ -7,6 +7,7 @@
           "PackageName": "Core",
           "PackageId": "com.fixer33.core",
           "PackageUrl": "https://github.com/Fixer33/PackageCore.git",
+          "Version": "2.2.5",
           "Dependencies": [
             "com.fixer33.extenject-fork"
           ]
@@ -15,6 +16,7 @@
           "PackageName": "UI Core",
           "PackageId": "com.fixer33.ui-core",
           "PackageUrl": "https://github.com/Fixer33/UI-Core.git",
+          "Version": "1.6.0",
           "Dependencies": [
             "com.fixer33.core"
           ]
@@ -63,17 +65,20 @@
         {
           "PackageName": "Observable Variables",
           "PackageId": "com.fixer33.observable-variables",
-          "PackageUrl": "https://github.com/Fixer33/ObservableVariablesPackage.git"
+          "PackageUrl": "https://github.com/Fixer33/ObservableVariablesPackage.git",
+          "Version": "1.2.0"
         },
         {
           "PackageName": "Easy Events",
           "PackageId": "com.fixer33.easy-events",
-          "PackageUrl": "https://github.com/Fixer33/EasyEventsPackage.git"
+          "PackageUrl": "https://github.com/Fixer33/EasyEventsPackage.git",
+          "Version": "1.0.1"
         },
         {
           "PackageName": "Item Combining",
           "PackageId": "com.fixer33.item-combining",
           "PackageUrl": "https://github.com/Fixer33/ItemCombiningPackage.git",
+          "Version": "2.0.0",
           "Dependencies": [
             "com.fixer33.core"
           ]
@@ -81,17 +86,20 @@
         {
           "PackageName": "Radial Menu",
           "PackageId": "com.fixer33.radial-menu",
-          "PackageUrl": "https://github.com/Fixer33/RadialMenuPackage.git"
+          "PackageUrl": "https://github.com/Fixer33/RadialMenuPackage.git",
+          "Version": "1.0.1"
         },
         {
           "PackageName": "Utilities",
           "PackageId": "com.fixer33.utilities",
-          "PackageUrl": "https://github.com/Fixer33/UtilitiesPackage.git"
+          "PackageUrl": "https://github.com/Fixer33/UtilitiesPackage.git",
+          "Version": "1.3.0"
         },
         {
           "PackageName": "Modular console",
           "PackageId": "com.fixer33.modular-console",
-          "PackageUrl": "https://github.com/Fixer33/ModularConsolePackage.git"
+          "PackageUrl": "https://github.com/Fixer33/ModularConsolePackage.git",
+          "Version": "1.2.0"
         },
         {
           "PackageName": "Unity Utility Library (gitamend)",
@@ -106,7 +114,8 @@
         {
           "PackageName": "Orientation UI Elements",
           "PackageId": "com.fixer33.orientation-ui-elements",
-          "PackageUrl": "https://github.com/Fixer33/Orientation-UI-Elements.git"
+          "PackageUrl": "https://github.com/Fixer33/Orientation-UI-Elements.git",
+          "Version": "1.0.0"
         },
         {
           "PackageName": "TextFx",
@@ -121,7 +130,8 @@
         {
           "PackageName": "Build Finish Notifier",
           "PackageId": "com.fixer33.build-finish-notifier",
-          "PackageUrl": "https://github.com/Fixer33/BuildFinishNotifierPackage.git"
+          "PackageUrl": "https://github.com/Fixer33/BuildFinishNotifierPackage.git",
+          "Version": "1.0.0"
         }
       ]
     }

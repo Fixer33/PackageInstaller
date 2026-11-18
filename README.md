@@ -53,7 +53,7 @@ Package Installer is a Unity Editor tool designed to simplify the installation a
 ### Opening the Packages Window
 Once installed, open the **Package Installer** window from:
 
-**Window > Fixer33 > Package Installer**
+**Tools > Fixer33 > Package Installer**
 
 ### Managing Packages
 - The window displays all installed custom Git packages.
@@ -67,3 +67,8 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 Make installation of custom Unity packages easier with Package Installer!
 
+
+## Documentation
+
+- [Package Description](Documentation/Package%20Description.md)
+- [Open Questions](Documentation/Open%20Questions.md)
