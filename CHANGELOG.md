@@ -1,11 +1,24 @@
-## [Unreleased]
+## [2.1.2] - 2026-11-20
 
 ### Added
-- Restyled window (dark tokens, group cards, status badges).
-- Bulk Install / Update / Remove, Update all, per-row Update, search and All / Installed / Updates filters.
-- Optional `Version` in `packages-list.json` for update detection.
-- Remove confirmation with dependents warning; progress / summary view.
+- Redesigned window: dark tokens, group cards, status badges.
+- Package state model (not installed, installed, update available) with version comparison.
+- Row selection and bulk action bar: Install / Update / Remove selected.
+- "Update all" and per-row Update.
+- Safe removal: dependency check and confirmation listing dependents.
+- Progress view with a summary of operation results.
+- Search and All / Installed / Updates filters.
+- Optional `Version` field in `packages-list.json` for update detection; list updated with current package versions.
 - Editor tests for state resolution and dependency checks.
+- Documentation: package description, usage guide, open questions.
+
+### Fixed
+- Empty stylesheet caused by unsupported USS selectors.
+- Null guard in `PollRequest`.
+
+### Changed
+- Editor assembly no longer references the removed GUID dependency (empty `references`).
+- README updated.
 
 ## [2.1.1] - 2026-04-16
 
