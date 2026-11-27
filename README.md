@@ -28,6 +28,8 @@ Package Installer is a Unity Editor tool designed to simplify the installation a
 - [Build Finish Notifier](https://github.com/Fixer33/BuildFinishNotifierPackage)
 - [Utilities](https://github.com/Fixer33/UtilitiesPackage.git)
 - [Orientation UI Elements](https://github.com/Fixer33/Orientation-UI-Elements.git)
+- [Input Manager](https://github.com/Fixer33/InputManagerPackage.git)
+- [Test Automation](https://github.com/Fixer33/Test-Automation-Package.git)
 - [Modular console](https://github.com/Fixer33/ModularConsolePackage.git)
 - [Unity Utility Library (gitamend)](https://github.com/adammyhre/Unity-Utils.git)
 

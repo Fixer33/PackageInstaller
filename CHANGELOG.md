@@ -1,3 +1,8 @@
+## [2.1.3] - 2026-11-28
+
+### Added
+- Input Manager and Test Automation (depends on Input Manager) in the Tools group of `packages-list.json`.
+
 ## [2.1.2] - 2026-11-20
 
 ### Added

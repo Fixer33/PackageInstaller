@@ -105,6 +105,21 @@
           "PackageName": "Unity Utility Library (gitamend)",
           "PackageId": "com.gitamend.unityutils",
           "PackageUrl": "https://github.com/adammyhre/Unity-Utils.git"
+        },
+        {
+          "PackageName": "Input Manager",
+          "PackageId": "com.fixer33.input-manager",
+          "PackageUrl": "https://github.com/Fixer33/InputManagerPackage.git",
+          "Version": "1.1.0"
+        },
+        {
+          "PackageName": "Test Automation",
+          "PackageId": "com.fixer33.test-automation",
+          "PackageUrl": "https://github.com/Fixer33/Test-Automation-Package.git",
+          "Version": "1.0.0",
+          "Dependencies": [
+            "com.fixer33.input-manager"
+          ]
         }
       ]
     },
