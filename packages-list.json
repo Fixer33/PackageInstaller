@@ -7,7 +7,7 @@
           "PackageName": "Core",
           "PackageId": "com.fixer33.core",
           "PackageUrl": "https://github.com/Fixer33/PackageCore.git",
-          "Version": "3.0.0",
+          "Version": "3.1.0",
           "Dependencies": [
             "com.fixer33.extenject-fork"
           ]
@@ -16,17 +16,16 @@
           "PackageName": "UI Core",
           "PackageId": "com.fixer33.ui-core",
           "PackageUrl": "https://github.com/Fixer33/UI-Core.git",
-          "Version": "1.7.0",
+          "Version": "1.8.0",
           "Dependencies": [
-            "com.fixer33.core",
-            "com.fixer33.platform-services"
+            "com.fixer33.core"
           ]
         },
         {
           "PackageName": "Platform Services (IAP, ads, analytics)",
           "PackageId": "com.fixer33.platform-services",
           "PackageUrl": "https://github.com/Fixer33/Platform-Services-Package.git",
-          "Version": "1.0.0",
+          "Version": "1.1.0",
           "Dependencies": [
             "com.fixer33.core"
           ]

@@ -1,3 +1,8 @@
+## [2.1.5] - 2026-11-28
+
+### Changed
+- `packages-list.json`: Core 3.1.0, Platform Services 1.1.0, UI Core 1.8.0 (depends on Core only again).
+
 ## [2.1.4] - 2026-11-28
 
 ### Changed
