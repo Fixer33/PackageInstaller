@@ -7,7 +7,7 @@
           "PackageName": "Core",
           "PackageId": "com.fixer33.core",
           "PackageUrl": "https://github.com/Fixer33/PackageCore.git",
-          "Version": "2.2.6",
+          "Version": "3.0.0",
           "Dependencies": [
             "com.fixer33.extenject-fork"
           ]
@@ -16,7 +16,17 @@
           "PackageName": "UI Core",
           "PackageId": "com.fixer33.ui-core",
           "PackageUrl": "https://github.com/Fixer33/UI-Core.git",
-          "Version": "1.6.1",
+          "Version": "1.7.0",
+          "Dependencies": [
+            "com.fixer33.core",
+            "com.fixer33.platform-services"
+          ]
+        },
+        {
+          "PackageName": "Platform Services (IAP, ads, analytics)",
+          "PackageId": "com.fixer33.platform-services",
+          "PackageUrl": "https://github.com/Fixer33/Platform-Services-Package.git",
+          "Version": "1.0.0",
           "Dependencies": [
             "com.fixer33.core"
           ]
@@ -93,7 +103,7 @@
           "PackageName": "Utilities",
           "PackageId": "com.fixer33.utilities",
           "PackageUrl": "https://github.com/Fixer33/UtilitiesPackage.git",
-          "Version": "1.3.1"
+          "Version": "1.4.0"
         },
         {
           "PackageName": "Modular console",
@@ -110,7 +120,7 @@
           "PackageName": "Input Manager",
           "PackageId": "com.fixer33.input-manager",
           "PackageUrl": "https://github.com/Fixer33/InputManagerPackage.git",
-          "Version": "1.1.0"
+          "Version": "1.2.0"
         },
         {
           "PackageName": "Test Automation",
@@ -120,6 +130,12 @@
           "Dependencies": [
             "com.fixer33.input-manager"
           ]
+        },
+        {
+          "PackageName": "Interaction System",
+          "PackageId": "com.fixer33.interaction-system",
+          "PackageUrl": "https://github.com/Fixer33/Interaction-System-Package.git",
+          "Version": "1.0.0"
         }
       ]
     },
@@ -143,10 +159,10 @@
       "Name": "Editor tools",
       "Records": [
         {
-          "PackageName": "Build Finish Notifier",
-          "PackageId": "com.fixer33.build-finish-notifier",
-          "PackageUrl": "https://github.com/Fixer33/BuildFinishNotifierPackage.git",
-          "Version": "1.0.1"
+          "PackageName": "Build Tools",
+          "PackageId": "com.fixer33.build-tools",
+          "PackageUrl": "https://github.com/Fixer33/BuildToolsPackage.git",
+          "Version": "2.0.0"
         }
       ]
     }

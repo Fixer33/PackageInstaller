@@ -1,3 +1,11 @@
+## [2.1.4] - 2026-11-28
+
+### Changed
+- `packages-list.json`: Build Finish Notifier replaced by Build Tools (`com.fixer33.build-tools`, renamed package); versions bumped for Core 3.0.0, Utilities 1.4.0, Input Manager 1.2.0.
+
+### Added
+- Platform Services (`com.fixer33.platform-services`, depends on Core) in the Core group; Interaction System (`com.fixer33.interaction-system`) in the Tools group.
+
 ## [2.1.3] - 2026-11-28
 
 ### Added
