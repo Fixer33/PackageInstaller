@@ -1,3 +1,8 @@
+## [2.1.6] - 2026-11-30
+
+### Added
+- `packages-list.json`: Gameplay Basics (`com.fixer33.gameplay-basics` 1.0.0) and Vision Cone (`com.fixer33.vision-cone` 0.3.0) in the Tools group.
+
 ## [2.1.5] - 2026-11-28
 
 ### Changed

@@ -135,6 +135,18 @@
           "PackageId": "com.fixer33.interaction-system",
           "PackageUrl": "https://github.com/Fixer33/Interaction-System-Package.git",
           "Version": "1.0.0"
+        },
+        {
+          "PackageName": "Gameplay Basics (health and damage, wave spawner)",
+          "PackageId": "com.fixer33.gameplay-basics",
+          "PackageUrl": "https://github.com/Fixer33/GameplayBasicsPackage.git",
+          "Version": "1.0.0"
+        },
+        {
+          "PackageName": "Vision Cone (top-down view cone, URP mask)",
+          "PackageId": "com.fixer33.vision-cone",
+          "PackageUrl": "https://github.com/Fixer33/VisionConePackage.git",
+          "Version": "0.3.0"
         }
       ]
     },
