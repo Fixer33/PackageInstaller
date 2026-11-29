@@ -139,13 +139,13 @@
         {
           "PackageName": "Gameplay Basics (health and damage, wave spawner)",
           "PackageId": "com.fixer33.gameplay-basics",
-          "PackageUrl": "https://github.com/Fixer33/GameplayBasicsPackage.git",
+          "PackageUrl": "https://github.com/Fixer33/Gameplay-Basics-Package.git",
           "Version": "1.0.0"
         },
         {
           "PackageName": "Vision Cone (top-down view cone, URP mask)",
           "PackageId": "com.fixer33.vision-cone",
-          "PackageUrl": "https://github.com/Fixer33/VisionConePackage.git",
+          "PackageUrl": "https://github.com/Fixer33/Vision-Cone-Package.git",
           "Version": "0.3.0"
         }
       ]
