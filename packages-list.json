@@ -7,7 +7,7 @@
           "PackageName": "Core",
           "PackageId": "com.fixer33.core",
           "PackageUrl": "https://github.com/Fixer33/PackageCore.git",
-          "Version": "3.1.0",
+          "Version": "4.0.0",
           "Dependencies": [
             "com.fixer33.extenject-fork",
             "com.cysharp.unitask"
@@ -17,7 +17,7 @@
           "PackageName": "UI Core",
           "PackageId": "com.fixer33.ui-core",
           "PackageUrl": "https://github.com/Fixer33/UI-Core.git",
-          "Version": "1.8.0",
+          "Version": "2.0.0",
           "Dependencies": [
             "com.fixer33.core"
           ]
@@ -26,7 +26,7 @@
           "PackageName": "Platform Services (IAP, ads, analytics)",
           "PackageId": "com.fixer33.platform-services",
           "PackageUrl": "https://github.com/Fixer33/Platform-Services-Package.git",
-          "Version": "1.1.0",
+          "Version": "1.2.0",
           "Dependencies": [
             "com.fixer33.core"
           ]
@@ -158,7 +158,7 @@
           "PackageName": "Orientation UI Elements",
           "PackageId": "com.fixer33.orientation-ui-elements",
           "PackageUrl": "https://github.com/Fixer33/Orientation-UI-Elements.git",
-          "Version": "1.0.0-alpha.1"
+          "Version": "1.1.0"
         },
         {
           "PackageName": "TextFx",
