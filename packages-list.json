@@ -9,7 +9,8 @@
           "PackageUrl": "https://github.com/Fixer33/PackageCore.git",
           "Version": "3.1.0",
           "Dependencies": [
-            "com.fixer33.extenject-fork"
+            "com.fixer33.extenject-fork",
+            "com.cysharp.unitask"
           ]
         },
         {
