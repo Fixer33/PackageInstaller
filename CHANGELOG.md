@@ -1,3 +1,8 @@
+## [2.1.8] - 2026-12-02
+
+### Changed
+- `packages-list.json`: Core 4.0.2.
+
 ## [2.1.7] - 2026-12-02
 
 ### Changed

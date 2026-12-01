@@ -7,7 +7,7 @@
           "PackageName": "Core",
           "PackageId": "com.fixer33.core",
           "PackageUrl": "https://github.com/Fixer33/PackageCore.git",
-          "Version": "4.0.0",
+          "Version": "4.0.2",
           "Dependencies": [
             "com.fixer33.extenject-fork",
             "com.cysharp.unitask"
