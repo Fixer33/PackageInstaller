@@ -1,3 +1,8 @@
+## [2.1.7] - 2026-12-02
+
+### Changed
+- `packages-list.json`: Test Automation 1.1.0.
+
 ## [2.1.6] - 2026-11-30
 
 ### Added
