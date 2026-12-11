@@ -17,7 +17,7 @@
           "PackageName": "UI Core",
           "PackageId": "com.fixer33.ui-core",
           "PackageUrl": "https://github.com/Fixer33/UI-Core.git",
-          "Version": "2.0.0",
+          "Version": "2.0.2",
           "Dependencies": [
             "com.fixer33.core"
           ]
@@ -120,7 +120,7 @@
           "PackageName": "Input Manager",
           "PackageId": "com.fixer33.input-manager",
           "PackageUrl": "https://github.com/Fixer33/InputManagerPackage.git",
-          "Version": "1.2.0"
+          "Version": "1.2.1"
         },
         {
           "PackageName": "Test Automation",
@@ -135,7 +135,7 @@
           "PackageName": "Interaction System",
           "PackageId": "com.fixer33.interaction-system",
           "PackageUrl": "https://github.com/Fixer33/Interaction-System-Package.git",
-          "Version": "1.0.0"
+          "Version": "1.1.0"
         },
         {
           "PackageName": "Gameplay Basics (health and damage, wave spawner)",
@@ -147,7 +147,13 @@
           "PackageName": "Vision Cone (top-down view cone, URP mask)",
           "PackageId": "com.fixer33.vision-cone",
           "PackageUrl": "https://github.com/Fixer33/Vision-Cone-Package.git",
-          "Version": "0.3.0"
+          "Version": "0.3.1"
+        },
+        {
+          "PackageName": "Perception (AI hearing through walls, doors and floors)",
+          "PackageId": "com.fixer33.perception",
+          "PackageUrl": "https://github.com/Fixer33/PerceptionPackage.git",
+          "Version": "0.1.0"
         }
       ]
     },

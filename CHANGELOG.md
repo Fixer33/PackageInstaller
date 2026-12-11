@@ -1,3 +1,11 @@
+## [2.1.9] - 2026-12-11
+
+### Added
+- `packages-list.json`: Perception (`com.fixer33.perception` 0.1.0) in the Tools group.
+
+### Changed
+- `packages-list.json`: UI Core 2.0.2, Input Manager 1.2.1, Interaction System 1.1.0, Vision Cone 0.3.1.
+
 ## [2.1.8] - 2026-12-02
 
 ### Changed
