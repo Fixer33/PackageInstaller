@@ -153,7 +153,7 @@
           "PackageName": "Perception (AI hearing through walls, doors and floors)",
           "PackageId": "com.fixer33.perception",
           "PackageUrl": "https://github.com/Fixer33/PerceptionPackage.git",
-          "Version": "0.1.0"
+          "Version": "0.2.0"
         }
       ]
     },

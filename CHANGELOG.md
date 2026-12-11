@@ -1,3 +1,8 @@
+## [2.1.10] - 2026-12-12
+
+### Changed
+- `packages-list.json`: Perception 0.2.0.
+
 ## [2.1.9] - 2026-12-11
 
 ### Added
